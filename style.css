@@ -1,0 +1,448 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    flex-wrap: wrap;
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", "Noto Sans", "Liberation Sans", Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+}
+
+@keyframes title {
+    0% {
+        color: white;
+    }
+    25% {
+        color: red;
+    }
+    50% {
+        color: yellow;
+    }
+    75% {
+        color: goldenrod;
+    }
+    80% {
+        color: red;
+    }
+    85% {
+        color: #272639;
+    }
+    100% {
+        color: white;
+    }
+}
+
+.signin {
+    background-color: rgb(252, 55, 68);
+    border-radius: 50px;
+    height: 50px;
+    width: 80px;
+    padding: 10px;
+}
+
+button {
+    font-weight: bolder;
+    letter-spacing: 1.5px;
+    border: none;
+}
+
+a {
+    text-decoration: none;
+}
+
+header nav h2 {
+    animation-name: title;
+    animation-duration: 4s;
+    animation-iteration-count: 10000;
+}
+
+main {
+    width: 80%;
+    justify-self: center;
+}
+
+body {
+    color: #ffffff;
+    background: url(https://4kwallpapers.com/images/wallpapers/playstation-blue-1920x1080-24671.jpg)no-repeat fixed center;
+}
+
+ :root {
+    --main-c: #1f35c5;
+}
+
+header {
+    background-color: var(--main-c);
+    border-bottom-left-radius: 30px;
+    border-bottom-right-radius: 30px;
+    height: 150px;
+    box-shadow: 4px 4px 3px rgba(0, 0, 0, 0.397);
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    margin-left: 300px;
+    margin-right: 300px;
+    padding: 10px;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    align-items: center;
+    transition: 0.2s;
+}
+
+.d1 input {
+    box-shadow: 5px 5px 5px rgba(0, 0, 0, 0.502);
+}
+
+.d1 button {
+    box-shadow: 5px 5px 5px rgba(0, 0, 0, 0.502);
+}
+
+nav ul li {
+    margin-left: 50px;
+}
+
+.d1 {
+    margin-top: 70px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #ffffff;
+}
+
+nav ul li :hover {
+    background-color: #595693;
+    border-radius: 50px;
+    padding: 5px;
+    transition: 0.2s;
+}
+
+#intro {
+    display: flex;
+    line-height: 100px;
+    background-color: #1f35c570;
+    border-bottom-left-radius: 200px;
+    border-bottom-right-radius: 200px;
+    height: 800px;
+    width: 1904px;
+    margin-left: -190px;
+    justify-content: center;
+    box-shadow: 10px 6px 11px rgba(0, 0, 0, 0.179);
+}
+
+.gg span {
+    color: rgb(252, 55, 68);
+}
+
+.int {
+    line-height: 39px;
+}
+
+#intro .gg {
+    font-size: 50px;
+    font-weight: bolder;
+}
+
+#intro input {
+    height: 50px;
+    width: 500px;
+    border-radius: 50px;
+    padding: 10px;
+}
+
+#intro button {
+    height: 50px;
+    border: none;
+    border-radius: 50px;
+    width: 120px;
+    background-color: rgb(252, 55, 68);
+    box-shadow: 5px 5px 5px rgba(0, 0, 0, 0.502);
+    color: #ffffff;
+    transition: 0.2s;
+}
+
+#intro button:hover {
+    background-color: #1f35c5;
+    transition: 0.2s;
+}
+
+.game1 {
+    border: 2px white solid;
+    width: 500px;
+    border-top-left-radius: 15px;
+    border-top-right-radius: 15px;
+    margin-left: 150px;
+}
+
+.lastofus {
+    width: 495px;
+    border-radius: 15px;
+    box-shadow: 9px 9px 5px rgba(0, 0, 0, 0.539);
+}
+
+.body div {
+    background-color: white;
+    width: 360px;
+    height: 220px;
+    border-radius: 20px;
+    color: black;
+    text-align: center;
+    padding-top: 50px;
+    box-shadow: 9px 9px 5px rgba(0, 0, 0, 0.679);
+    transition: 0.1s;
+}
+
+.body div:hover {
+    background-color: rgb(222, 211, 243);
+    width: 360px;
+    height: 220px;
+    border-radius: 20px;
+    color: rgb(21, 20, 20);
+    text-align: center;
+    padding-top: 50px;
+    box-shadow: 11px 11px 5px rgba(0, 0, 0, 0.498);
+    transition: 0.1s;
+    margin-bottom: 8px;
+}
+
+.trending img {
+    height: 50px;
+    width: 50px;
+}
+
+.body {
+    display: flex;
+    justify-content: space-between;
+    border-radius: 20px;
+    align-items: center;
+    padding: 10px;
+}
+
+.viewall {
+    display: flex;
+    justify-content: end;
+}
+
+.tr {
+    margin-top: 60px;
+}
+
+.trinfo {
+    line-height: 57px;
+    width: 300px;
+    margin-top: 100px;
+}
+
+.games {
+    display: flex;
+    justify-content: space-around;
+    margin-top: 70px;
+}
+
+.games img {
+    height: 210px;
+    width: 295px;
+    border-radius: 20px;
+}
+
+.games div {
+    border-radius: 20px;
+    background-color: rgba(102, 99, 99, 0.461);
+    box-shadow: 9px 9px 5px rgba(0, 0, 0, 0.527);
+    transition: 0.1s;
+}
+
+.games h2 {
+    padding: 20px;
+    margin-left: 10px;
+}
+
+.mostplayed {
+    background-color: #1f35c560;
+    border-radius: 40px;
+    margin-top: 100px;
+    padding: 20px;
+}
+
+.games_mostplayed {
+    padding: 20px;
+    display: flex;
+    flex-wrap: flex;
+    justify-content: space-around;
+}
+
+.mw1 img {
+    width: 315px;
+}
+
+.games_mostplayed div {
+    border-radius: 20px;
+    height: 295px;
+    width: 237px;
+    background-color: rgba(102, 99, 99, 0.461);
+    text-align: center;
+    line-height: 55px;
+    box-shadow: 9px 9px 5px rgba(0, 0, 0, 0.527);
+}
+
+.games_mostplayed img {
+    height: 245px;
+    width: 237px;
+    border-radius: 20px;
+}
+
+.vall {
+    border-radius: 50px;
+    height: 50px;
+    width: 120px;
+    background-color: rgb(252, 55, 68);
+    ;
+}
+
+.finnal #pic {
+    position: absolute;
+    z-index: -1;
+    display: block;
+    justify-self: center;
+    height: 600px;
+    margin-top: 100px;
+}
+
+.finnal img {
+    height: 450px;
+    border-radius: 20px;
+}
+
+.ourshop {
+    background-color: #ffffffbe;
+    width: 550px;
+    height: 600px;
+    color: black;
+    flex-wrap: wrap;
+    padding: 20px;
+    text-align: center;
+    font-weight: bold;
+    border-radius: 20px;
+    margin-left: 20px;
+    margin-top: 250px;
+    padding-right: 20px;
+}
+
+.finnal span {
+    color: rgb(25, 25, 250);
+}
+
+.ourshop p {
+    color: rgb(65, 65, 65);
+    text-align: left;
+    margin-left: 100px;
+}
+
+.ourshop h1 {
+    text-align: left;
+    justify-self: center;
+    margin-bottom: 70px;
+    margin-right: 40px;
+}
+
+.ourshop h3 {
+    color: rgb(252, 55, 68);
+    text-align: left;
+    margin-left: 100px;
+    margin-bottom: 40px;
+}
+
+.ourshop button {
+    margin-top: 90px;
+    margin-right: 200px;
+    border-radius: 50px;
+    background-color: rgb(252, 55, 68);
+    height: 50px;
+    width: 160px;
+    border: none;
+    box-shadow: 5px 5px 5px rgba(0, 0, 0, 0.784);
+}
+
+.sub {
+    background-color: #ffffffbe;
+    width: 550px;
+    height: 400px;
+    color: black;
+    flex-wrap: wrap;
+    padding: 20px;
+    text-align: center;
+    font-weight: bold;
+    border-radius: 20px;
+    padding-right: 20px;
+    justify-self: end;
+    margin-top: -340px;
+}
+
+.sub button {
+    border-radius: 50px;
+    background-color: rgb(252, 55, 68);
+    height: 50px;
+    width: 160px;
+    border: none;
+    box-shadow: 5px 5px 5px rgba(0, 0, 0, 0.789);
+}
+
+@keyframes myAnimation {
+    0% {
+        border: 2px solid red;
+    }
+    25% {
+        border: 2px solid yellow;
+    }
+    50% {
+        border: 2px solid blue;
+    }
+    100% {
+        border: 2px solid green;
+    }
+}
+
+.sub input {
+    height: 50px;
+    border-radius: 20px;
+    border: none;
+    width: 260px;
+    box-shadow: 5px 5px 5px rgba(0, 0, 0, 0.784);
+    animation-name: myAnimation;
+    animation-duration: 4s;
+    animation-iteration-count: 10000;
+}
+
+footer section {
+    justify-self: center;
+    background-color: var(--main-c);
+    padding: 50px;
+    line-height: 70px;
+}
+
+footer {
+    background-color: var(--main-c);
+    height: 200px;
+    border-top-left-radius: 150px;
+    border-top-right-radius: 150px;
+}
+
+header section {
+    justify-self: center;
+    margin-left: 300px;
+    margin-right: 300px;
+    height: 200px;
+    border-radius: 100px 100px 100px 100px;
+    border: 1px rgba(128, 128, 128, 0.79) solid;
+    border-bottom-left-radius: 100px;
+    border-bottom-right-radius: 100px;
+    width: 100%;
+    justify-items: center;
+}
+
+.contactus_div1 {
+    width: 300px;
+    border: red solid 2px;
+}
